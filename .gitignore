@@ -1,0 +1,31 @@
+# Private configuration
+secrets.h
+.env*
+*.local.*
+
+# Credentials
+*.pem
+*.key
+
+# Build artifacts
+*.bin
+*.elf
+*.hex
+*.map
+*.log
+*.zip
+
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Arduino
+build/
+.pio/
+
+# Personal screenshots
+*.png
+*.jpg
+*.jpeg
+*.heic
