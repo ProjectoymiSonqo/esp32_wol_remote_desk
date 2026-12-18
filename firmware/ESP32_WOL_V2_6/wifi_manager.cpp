@@ -37,6 +37,7 @@ void installWiFiLog() { WiFi.onEvent(logEvent); }
 void SmartAdafruitIO::_connect() {
   _client->setCACert(_aio_root_ca);
   WiFi.mode(WIFI_STA);
+  WiFi.setSleep(false);
   WiFi.setAutoReconnect(false);
   _disconnect();
   _status = AIO_NET_DISCONNECTED;
